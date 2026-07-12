@@ -1,0 +1,12 @@
+{
+  "name": "mk-stats-bot",
+  "version": "1.0.0",
+  "description": "Bot Slack qui chronomètre les réponses au 'mk ?'",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.21.4"
+  }
+}
